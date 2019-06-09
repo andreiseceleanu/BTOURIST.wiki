@@ -1,3 +1,2 @@
 Welcome to the BTOURIST wiki!
 
-![https://www.google.ro/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwiPrfmFhN3iAhUEjqQKHcC1C-MQjRx6BAgBEAU&url=https%3A%2F%2Fhelp.github.com%2Fen%2Farticles%2Fabout-readmes&psig=AOvVaw1xBkkjo5omG8i_QqlDle-e&ust=1560191404624687](https://www.google.ro/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwiPrfmFhN3iAhUEjqQKHcC1C-MQjRx6BAgBEAU&url=https%3A%2F%2Fhelp.github.com%2Fen%2Farticles%2Fabout-readmes&psig=AOvVaw1xBkkjo5omG8i_QqlDle-e&ust=1560191404624687)
