@@ -1,3 +1,3 @@
 Welcome to the BTOURIST wiki!
 
-[[https://github.com/andreiseceleanu/BTOURIST/btourist-login.png|alt=octocat]]
+[[https://github.com/andreiseceleanu/BTOURIST/blob/master/btourist-login.png|alt=octocat]]
